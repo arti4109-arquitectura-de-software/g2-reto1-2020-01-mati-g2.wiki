@@ -1,6 +1,6 @@
 # Funcional
 
-![funcional](https://user-images.githubusercontent.com/15188985/74211591-8cbc2a00-4c5e-11ea-9a82-ff5c14e9edf4.png)
+[![funcional](https://user-images.githubusercontent.com/15188985/74211591-8cbc2a00-4c5e-11ea-9a82-ff5c14e9edf4.png)](https://www.lucidchart.com/documents/view/c2c6c8a9-6fe4-4206-88ad-217d0334efee/8_zuSLDViWKR)
 
 
 # Despliegue
