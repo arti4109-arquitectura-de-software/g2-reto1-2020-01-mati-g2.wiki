@@ -1,11 +1,9 @@
 # Funcional
-![funcional1](https://user-images.githubusercontent.com/15188985/74211407-c93b5600-4c5d-11ea-8692-add634c0d5fa.png)
-![funcional2](https://user-images.githubusercontent.com/15188985/74211408-c9d3ec80-4c5d-11ea-931c-72058537894a.png)
-![funcional3](https://user-images.githubusercontent.com/15188985/74211410-ca6c8300-4c5d-11ea-91e5-b6e5160300e9.png)
-![funcional4](https://user-images.githubusercontent.com/15188985/74211409-c9d3ec80-4c5d-11ea-995f-9f0dc2db0db7.png)
+
 
 
 # Despliegue
+![despliegue](https://user-images.githubusercontent.com/15188985/74211561-61393f80-4c5e-11ea-874c-1426d46015f4.png)
 
 
 # Concurrencia
