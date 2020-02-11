@@ -2,5 +2,5 @@
 
 Descripción del proyecto y su arquitectura.
 
-[a relative link](DescripcionGeneral.md)
+[Descripcion General](Descripción.md)
 
